@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "修仙Demo",
+    "slug": "xiuxian-demo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.xiuxian.demo"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f6599d9f-a0f4-4c35-a487-ecc21634c268"
+      }
+    }
+  }
+}
